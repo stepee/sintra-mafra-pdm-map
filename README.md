@@ -2,6 +2,8 @@
 
 An interactive map of the municipal master plans (Plano Diretor Municipal) of Sintra and Mafra, Portugal. Click any spot to see its official zone, parish, home and land prices per m², and published plan changes. It is not an official document.
 
+**Open the map: https://stepee.github.io/sintra-mafra-pdm-map/**
+
 ## Run it
 
     python3 -m http.server 8080
