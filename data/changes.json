@@ -1,0 +1,203 @@
+[
+ {
+  "id": "sintra-revision",
+  "scope": "Sintra",
+  "status": "formal",
+  "title": "New revision of the whole Sintra PDM",
+  "body": "The council opened a full revision. Suggestions are open until 5 January 2027, and drafting may take up to 36 months. The 2020 plan stays in force until a new one is published, and no new zones have been officially drawn yet.",
+  "date": "Notice of 7 Oct 2026",
+  "sources": [
+   [
+    "Sintra Notícias, 7 Oct 2026",
+    "https://sintranoticias.pt/2026/10/07/municipio-inicia-revisao-do-pdm-e-abre-periodo-de-participacao-publica/"
+   ],
+   [
+    "Closing date (Local)",
+    "https://localnoticias.pt/periodo-de-participacao-publica-para-revisao-do-pdm-de-sintra-decorre-ate-janeiro-de-2027/"
+   ],
+   [
+    "Aviso 24672/2026/2, cited by Apto",
+    "https://aptogroup.eu/blog/pdm-sintra"
+   ]
+  ],
+  "pt": {
+   "title": "Nova revisão de todo o PDM de Sintra",
+   "body": "A câmara abriu uma revisão completa. As sugestões podem ser enviadas até 5 de janeiro de 2027 e a elaboração pode demorar até 36 meses. O plano de 2020 continua em vigor até ser publicado um novo, e ainda não há novas zonas desenhadas oficialmente.",
+   "date": "Aviso de 7 out 2026"
+  }
+ },
+ {
+  "id": "mafra-revision",
+  "scope": "Mafra",
+  "status": "formal",
+  "title": "Second revision of the whole Mafra PDM",
+  "body": "Opened by Aviso 3108/2024 with a 36-month work period, which can be extended once. No new zones have been found published.",
+  "date": "Notice of 7 Feb 2024",
+  "sources": [
+   [
+    "Aviso 3108/2024 (Diário da República)",
+    "https://files.diariodarepublica.pt/2s/2024/02/027000000/0045800459.pdf"
+   ]
+  ],
+  "pt": {
+   "title": "Segunda revisão de todo o PDM de Mafra",
+   "body": "Aberta pelo Aviso 3108/2024, com um prazo de 36 meses que pode ser prorrogado uma vez. Não foram encontradas novas zonas publicadas.",
+   "date": "Aviso de 7 fev 2024"
+  }
+ },
+ {
+  "id": "lapa",
+  "scope": "Mafra",
+  "status": "formal",
+  "parishes": [
+   "110922"
+  ],
+  "title": "Lapa: rural land to urban, for industry and logistics",
+  "body": "The council opened Mafra's first simplified reclassification: about 24,000 m² of rural land at Lapa would become urban, for industry, storage or logistics. The exact parcel is not in the sources found, so the whole parish is outlined. A municipal consultation on this kind of reclassification closed on 26 November 2026; its outcome was not found.",
+  "date": "Council news of 22 Sep 2026",
+  "sources": [
+   [
+    "Câmara de Mafra, council meeting",
+    "https://www.cm-mafra.pt/pages/1129?news_id=9295"
+   ],
+   [
+    "Câmara de Mafra, consultation",
+    "https://www.cm-mafra.pt/pages/1129?news_id=9429"
+   ]
+  ],
+  "pt": {
+   "title": "Lapa: de solo rústico a urbano, para indústria e logística",
+   "body": "A câmara abriu a primeira reclassificação simplificada de Mafra: cerca de 24 000 m² de solo rústico na Lapa passariam a urbano, para indústria, armazenagem ou logística. As fontes não indicam a parcela exata, por isso está contornada toda a freguesia. Uma consulta municipal sobre este tipo de reclassificação terminou a 26 de novembro de 2026; o resultado não foi encontrado.",
+   "date": "Notícia da câmara de 22 set 2026"
+  }
+ },
+ {
+  "id": "cacem",
+  "scope": "Sintra",
+  "status": "formal",
+  "title": "Central Cacém: detailed plan being altered",
+  "body": "An alteration of the detailed plan for central Cacém (Plano de Pormenor da Área Central do Cacém) was announced in December 2024. Whether it has been approved was not found.",
+  "date": "Aviso 28119/2024/2, 12 Dec 2024",
+  "sources": [
+   [
+    "Câmara de Sintra, plans in force",
+    "https://cm-sintra.pt/sintra/espaco-publico/planos-territoriais-estrategicos/planos-em-vigor"
+   ]
+  ],
+  "plans": [
+   15
+  ],
+  "pt": {
+   "title": "Centro do Cacém: plano de pormenor em alteração",
+   "body": "Em dezembro de 2024 foi anunciada uma alteração ao Plano de Pormenor da Área Central do Cacém. Não foi possível confirmar se já foi aprovada.",
+   "date": "Aviso 28119/2024/2, 12 dez 2024"
+  }
+ },
+ {
+  "id": "coast",
+  "scope": "Sintra",
+  "status": "disputed",
+  "points": [
+   [
+    "Praia das Maçãs to Azenhas do Mar",
+    38.833,
+    -9.465
+   ],
+   [
+    "Praia Grande to Praia Pequena",
+    38.816,
+    -9.475
+   ],
+   [
+    "Azóia to Cabo da Roca",
+    38.774,
+    -9.487
+   ]
+  ],
+  "title": "Colares coast: possible denser building",
+  "body": "A petition says a preliminary document marks three stretches of the Colares coast for urban growth. This is disputed: a published reply says the council approved no such urbanisation, and the environment minister said she sees no risk of the natural park losing its status. Pins are approximate places, not boundaries.",
+  "date": "Petition of 22 Jul 2026",
+  "sources": [
+   [
+    "The petition",
+    "https://participacao.parlamento.pt/initiatives/6693/manifest"
+   ],
+   [
+    "The reply (Sintra Notícias)",
+    "https://sintranoticias.pt/2026/10/09/a-defesa-do-parque-natural-exige-verdade/"
+   ],
+   [
+    "The minister (Observador)",
+    "https://observador.pt/2026/08/07/ministra-do-ambiente-afasta-risco-de-desclassificacao-do-parque-natural-de-sintra-cascais/"
+   ]
+  ],
+  "pt": {
+   "title": "Costa de Colares: possível construção mais densa",
+   "body": "Uma petição diz que um documento preliminar aponta três troços da costa de Colares para crescimento urbano. Isto é contestado: uma resposta publicada diz que a câmara não aprovou essa urbanização, e a ministra do Ambiente disse não ver risco de o parque natural perder o estatuto. Os pontos são locais aproximados, não limites.",
+   "date": "Petição de 22 jul 2026"
+  }
+ },
+ {
+  "id": "uopg",
+  "scope": "Sintra",
+  "status": "planned",
+  "plans": [
+   46
+  ],
+  "title": "13 areas the current plan already sets aside for coordinated development",
+  "body": "The 2020 plan marks 13 planning units (UOPG). Most are business parks: Pêro Pinheiro and Montelavar, Morelena, Ral, Mem Martins, Abrunheira, Linhó and Manique, Bela Vista. Others are green parks, a science park, and Praia das Maçãs with Azenhas do Mar.",
+  "date": "PDM 2020, exact boundaries",
+  "sources": [
+   [
+    "Câmara de Sintra, plans in force",
+    "https://cm-sintra.pt/sintra/espaco-publico/planos-territoriais-estrategicos/planos-em-vigor"
+   ]
+  ],
+  "pt": {
+   "title": "13 áreas que o plano atual já reserva para desenvolvimento coordenado",
+   "body": "O plano de 2020 marca 13 unidades operativas de planeamento (UOPG). A maioria são parques empresariais: Pêro Pinheiro e Montelavar, Morelena, Ral, Mem Martins, Abrunheira, Linhó e Manique, Bela Vista. As outras são parques verdes, um parque de ciência, e Praia das Maçãs com Azenhas do Mar.",
+   "date": "PDM 2020, limites exatos"
+  }
+ },
+ {
+  "id": "carregueira",
+  "scope": "Sintra",
+  "status": "recent",
+  "title": "Serra da Carregueira: plan amended in 2026",
+  "body": "The urbanisation plan for Serra da Carregueira was adapted to the new land classes and to the farm and ecological reserves. Where a detailed plan like this applies, read it together with the PDM zone shown here.",
+  "date": "Declaração 31/2026/2, 14 May 2026",
+  "sources": [
+   [
+    "Diário da República",
+    "https://files.diariodarepublica.pt/2s/2026/05/093000000/0052400606.pdf"
+   ]
+  ],
+  "plans": [
+   13
+  ],
+  "pt": {
+   "title": "Serra da Carregueira: plano alterado em 2026",
+   "body": "O plano de urbanização da Serra da Carregueira foi adaptado às novas classes de solo e às reservas agrícola e ecológica. Onde existe um plano destes, deve ser lido em conjunto com a zona do PDM aqui mostrada.",
+   "date": "Declaração 31/2026/2, 14 mai 2026"
+  }
+ },
+ {
+  "id": "mafra-lag",
+  "scope": "Mafra",
+  "status": "recent",
+  "title": "Mafra PDM amended after this zoning was drawn",
+  "body": "Mafra's zoning data carries the plan date 13 March 2023, but a further adaptation is dated 15 June 2026. Whether it moved any zone boundary has not been confirmed, so check the current plan with the council.",
+  "date": "Declaração 37/2026/2, 15 Jun 2026",
+  "sources": [
+   [
+    "Explorador, list of Mafra PDM acts",
+    "https://explorador.pt/en/pdm/lisboa/mafra"
+   ]
+  ],
+  "pt": {
+   "title": "PDM de Mafra alterado depois desta cartografia",
+   "body": "Os dados de Mafra têm a data de plano 13 de março de 2023, mas há uma adaptação posterior, de 15 de junho de 2026. Não foi confirmado se mudou algum limite, por isso confirme o plano atual com a câmara.",
+   "date": "Declaração 37/2026/2, 15 jun 2026"
+  }
+ }
+]

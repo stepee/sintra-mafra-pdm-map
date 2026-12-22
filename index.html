@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sintra and Mafra PDM map</title>
+<meta name="claude:search" content="Interactive zoning map of the Sintra and Mafra municipal master plans (PDM) in Portugal. A dark, full-screen map with aerial photos, terrain or the plan alone, plus land parcels, farm (RAN) and ecological (REN) reserves, houses and streets. In English or Portuguese. Click a spot or draw a plot to see its zones, parcel, building restrictions, planned changes, and home and land prices per square metre in a side panel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<main id="map" aria-label="Zoning map"></main>
+<div id="mix" hidden><label for="strength" id="mixl"></label><input id="strength" type="range" min="10" max="100" step="5"></div>
+<div id="load" role="status">Loading zones</div>
+<aside id="panel">
+ <header><div id="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" lang="pt">PT</button><button data-l="en" lang="en">EN</button></div><h1 id="title">Sintra and Mafra PDM map</h1>
+ <p id="intro"></p>
+ <form id="find"><input id="q" list="plist" placeholder="Place, or 38.80, -9.38" aria-label="Find a place or coordinates" autocomplete="off"><datalist id="plist"></datalist><button id="go">Find</button></form>
+ </header>
+ 
+ <div id="tools"><button id="draw">Draw a plot</button><button id="pick">Select areas</button><button id="cancel" hidden>Cancel</button></div>
+ <p id="msg" role="status"></p>
+ <section id="picked" hidden></section>
+ <section id="here"></section>
+ <section id="spot" hidden aria-live="polite"></section>
+ <section id="cost"></section>
+ <nav role="tablist"><button role="tab" data-t="zones" aria-selected="true">Zones</button><button role="tab" data-t="changes">Changes</button><button role="tab" data-t="prices">Prices</button><button role="tab" data-t="about">Sources</button></nav>
+ <section id="zones"></section><section id="changes" hidden></section><section id="prices" hidden></section><section id="about" hidden></section>
+</aside>
+<button id="hide" aria-controls="panel"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div id="bar"><button id="toggle" aria-controls="panel" aria-expanded="false"><i hidden></i><span><b>Sintra and Mafra PDM map</b><small></small></span><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="finish2"></button><button id="cancel2"></button></div>
+<div id="toast" role="status"></div>
+<div id="picker" role="group" hidden></div>
+<script>
+// If the page cannot start, say so on the map instead of showing "Loading zones" for ever.
+const startError = m => { const b = document.getElementById('load'); if (b && !b.hidden) b.textContent = 'The map could not start. Close it and open it again. / O mapa não arrancou. Feche-o e abra-o de novo. (' + m + ')'; };
+addEventListener('error', e => startError(e.target?.src ? 'file ' + e.target.src.split('/').pop() : (e.message || 'error') + ' ' + (e.filename || '').split('/').pop() + ':' + (e.lineno || '')), true);
+</script>
+<script src="js/config.js"></script>
+<script src="lib/leaflet.js"></script>
+<script src="js/text.js"></script>
+<script src="js/app.js"></script>
+</body></html>

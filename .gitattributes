@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+*.json -text
+*.webp binary
+*.jpg binary
+*.png binary

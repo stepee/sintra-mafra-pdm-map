@@ -1,0 +1,6 @@
+__pycache__/
+ov/
+
+.last-refresh
+mapa-pdm-*.html
+_site/
