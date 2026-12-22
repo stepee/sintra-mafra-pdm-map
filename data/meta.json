@@ -1,7 +1,7 @@
 {
  "zoning": {
   "Sintra": {
-   "fetched": "2026-12-21",
+   "fetched": "2026-12-22",
    "plan": "PDM 2020 (RCM 7-B/2020)",
    "features": 2301,
    "source": "Câmara Municipal de Sintra map server",
@@ -19,12 +19,12 @@
  },
  "reserves": {
   "Sintra": {
-   "fetched": "2026-12-21",
+   "fetched": "2026-12-22",
    "ranHa": 4544
   }
  },
  "parcels": {
   "fetched": "2026-12-22",
-  "count": 68450
+  "count": 68457
  }
 }

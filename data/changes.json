@@ -72,6 +72,50 @@
   }
  },
  {
+  "id": "muxarro",
+  "scope": "Mafra",
+  "status": "formal",
+  "parishes": [
+   "110913"
+  ],
+  "title": "Casal do Muxarro: planned tourism area in Santo Isidoro",
+  "body": "The council put a detailed plan for a tourism development area on rural land at Casal do Muxarro out for public discussion, for 20 working days from August 2026. Whether it has been approved since was not found. The exact boundary is not in the notice, so the whole parish is outlined.",
+  "date": "Aviso 19839/2026/2, 11 Aug 2026",
+  "sources": [
+   [
+    "Diário da República",
+    "https://files.diariodarepublica.pt/2s/2026/08/154000000/0042500425.pdf"
+   ]
+  ],
+  "pt": {
+   "title": "Casal do Muxarro: núcleo turístico previsto em Santo Isidoro",
+   "body": "A câmara pôs em discussão pública, por 20 dias úteis a partir de agosto de 2026, um plano de pormenor para um núcleo de desenvolvimento turístico em solo rústico, no Casal do Muxarro. Não foi encontrado se já foi aprovado. O aviso não indica o limite exato, por isso está contornada toda a freguesia.",
+   "date": "Aviso 19839/2026/2, 11 ago 2026"
+  }
+ },
+ {
+  "id": "praia-grande",
+  "scope": "Sintra",
+  "status": "formal",
+  "title": "Praia Grande: houses allowed closer to plot edges",
+  "body": "The council backed a simplified alteration of the Praia Grande detailed plan and a public consultation of 20 working days. New buildings could stand 5 metres from the plot boundary, instead of the 10 and 15 metres required now. It is not approved yet: the regional authority gives an opinion and the municipal assembly has the final vote. The opposition PS objects, saying the area is inside the natural park and no environmental assessment was made.",
+  "date": "News of 25 Nov 2026",
+  "sources": [
+   [
+    "Notícias ao Minuto (Lusa)",
+    "https://www.noticiasaominuto.com/pais/3090316/pssintra-contesta-alteracao-simplificada-ao-plano-da-praia-grande-para-reduzir-afastamentos"
+   ]
+  ],
+  "plans": [
+   16
+  ],
+  "pt": {
+   "title": "Praia Grande: casas mais perto dos limites do lote",
+   "body": "A câmara aprovou abrir a consulta pública, de 20 dias úteis, de uma alteração simplificada ao Plano de Pormenor da Praia Grande. As novas construções poderiam ficar a 5 metros do limite do lote, em vez dos 10 e 15 metros exigidos hoje. Ainda não está aprovada: a CCDR dá parecer e a decisão final cabe à assembleia municipal. O PS contesta, dizendo que a área fica no parque natural e que não houve avaliação ambiental.",
+   "date": "Notícia de 25 nov 2026"
+  }
+ },
+ {
   "id": "cacem",
   "scope": "Sintra",
   "status": "formal",
