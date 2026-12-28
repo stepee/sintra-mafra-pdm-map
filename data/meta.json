@@ -1,25 +1,24 @@
 {
  "zoning": {
   "Sintra": {
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-28",
    "plan": "PDM 2020 (RCM 7-B/2020)",
    "features": 2301,
    "source": "Câmara Municipal de Sintra map server",
    "url": "https://cm-sintra.pt/sintra/espaco-publico/planos-territoriais-estrategicos/planos-em-vigor"
   },
   "Mafra": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-28",
    "plan": "PDM as published 13 March 2023",
    "features": 1709,
    "source": "DGT, Carta do Regime de Uso do Solo (CC BY 4.0)",
    "url": "https://dados.gov.pt/en/datasets/carta-do-regime-de-uso-do-solo-mafra/",
-   "via": "tcctr/pdm-map weekly copy",
    "planDate": "2023-03-13"
   }
  },
  "reserves": {
   "Sintra": {
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-28",
    "ranHa": 4544
   }
  },
