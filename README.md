@@ -54,8 +54,8 @@ The last step adds the Sintra council's own street names.
 
 - Aerial photos: DGT Ortofotos 2018, open. Overview images are in `data/photo`; from zoom 16 the site reads DGT's server live. Set `onlineBasemaps: false` in `js/config.js` only for a copy that ships its own close-up images.
 - Land parcels: DGT Cadastro Predial, CC BY 4.0. `python scripts/update_parcels.py`
-- Sintra RAN and REN: council map server. `python scripts/update_reserves.py`
-- Mafra RAN and REN: a fixed copy, dated July 2026, of the Lisbon metropolitan area server that has since closed (via tcctr/pdm-map), simplified to about 10 m. Replace it when the DGT services `SDISNITWFSSRUP_RAN_PT1` and `SDISNITWMSREN_1109_1` answer.
+- Sintra RAN and REN (council map server) and Mafra RAN (DGT, `SDISNITWFSSRUP_RAN_PT1`): `python scripts/update_reserves.py`
+- Mafra REN: a fixed copy, dated July 2026, of the Lisbon metropolitan area server that has since closed (via tcctr/pdm-map), simplified to about 10 m. DGT publishes it only as a picture (`SDISNITWMSREN_1109_1`). Compared with that picture on 29 December 2026 over the western nine tenths of the municipality: outlines agree, and the larger differences are the officially excluded areas, which the copy leaves out.
 
 ## Languages
 
